@@ -15,12 +15,12 @@ const Switch = () => {
                 isConnected &&
                 <div className={styles.options}>
                     {
-                        chains.filter(v => v.id !== chainId).map(
-                            v =>
-                                <button onClick={() => switchChain(v.id)} key={v.id}>
-                                    {v.name}
-                                </button>
-                        )
+                        chains.filter(v => v.id !== chainId).map(v => <button
+                            className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"
+                            onClick={() => switchChain({ chainId: v.id })}
+                            key={v.id}>
+                            switch to {v.name}
+                        </button>)
                     }
                 </div>
             }
