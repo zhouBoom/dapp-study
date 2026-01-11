@@ -1,8 +1,13 @@
+import Header from '../components/Header';
+import Info from '../components/Info';
+import Switch from '../components/Switch'
+
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center p-24">
-      <h1 className="text-4xl font-bold">DApp Study</h1>
-      <p className="mt-4 text-xl">Welcome to your clean Next.js app.</p>
+    <div>
+      <Header />
+      <Info />
+      <Switch />
     </div>
   );
 }
