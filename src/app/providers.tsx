@@ -1,10 +1,6 @@
 'use client';
-
 import * as React from 'react';
-import {
-    RainbowKitProvider,
-    getDefaultConfig,
-} from '@rainbow-me/rainbowkit';
+import { RainbowKitProvider, getDefaultConfig } from '@rainbow-me/rainbowkit';
 import {
     mainnet,
     polygon,
@@ -18,7 +14,7 @@ import { WagmiProvider } from 'wagmi';
 import '@rainbow-me/rainbowkit/styles.css';
 
 const config = getDefaultConfig({
-    appName: 'My DApp',
+    appName: 'Dapp1',
     projectId: 'fa0a41ac1edd5a24337819669de5c3b8', // Get one at https://cloud.walletconnect.com
     chains: [
         mainnet,
